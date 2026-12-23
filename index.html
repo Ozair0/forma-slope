@@ -6,28 +6,95 @@
 <meta name="description" content="Architecture and interiors in Los Angeles">
 <meta name="robots" content="noindex">
 <title>Forma — Architecture and interiors in Los Angeles</title>
+<meta property="og:type" content="website">
+<meta property="og:title" content="Forma — Architecture and interiors in Los Angeles">
+<meta property="og:url" content="https://forma-slope.vercel.app/">
+<meta property="og:image" content="https://forma-slope.vercel.app/preview.webp">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="icon.svg">
-<link rel="preload" as="image" href="assets/51.webp">
+<link rel="preload" fetchpriority="high" as="image" href="assets/52.webp">
 <link rel="stylesheet" href="style.css">
 <script defer src="app.js"></script>
+<link rel="stylesheet" href="experience.css">
+<script defer src="lenis.min.js"></script>
+<script defer src="experience.js"></script>
 </head>
 <body id="top">
 <main>
-<header><a href="#top" class="brand">◫ FORMA</a><nav><a href="#projects">Projects</a><a href="#process">Process</a><a href="#studio">Studio</a></nav><button data-inquire="Start a project">Start a project ↗</button><button class="menu round" aria-label="Navigation" aria-expanded="false"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7"><path d="M2 8h20M2 16h20"/></svg></button></header>
-<div class="build"><div class="hero">
- <div class="stage"><img class="cover" src="assets/52.webp" alt="Construction site at sunset"><img id="skeleton" class="cover" src="assets/57.webp" alt=""><img id="building" class="cover" src="assets/51.webp" alt="Five floors of curving balconies at Slope House"></div>
- <div class="intro"><h1>Quiet buildings.<br>Beautifully lived in.</h1><button class="action" id="construct">Watch it rise ↓</button></div>
- <div class="status"><span id="floor">Foundation</span><div></div></div>
- <div class="caption row"><span>Slope House &nbsp; / &nbsp; Los Angeles</span><a href="#projects">Skip to projects ↓</a></div>
-</div></div>
-<section class="section" id="projects"><div class="row"><h2>Selected work</h2><small>Residential / 01—03</small></div><div class="grid"><button class="tile" data-item="0"><figure><img loading="lazy" src="assets/51.webp" alt=""><span class="round"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 19 19 5M5 5h14v14"/></svg></span></figure><h3>Slope House</h3><p>West Hollywood · 18 residences</p></button><button class="tile" data-item="1"><figure><img loading="lazy" src="assets/p1.webp" alt=""><span class="round"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 19 19 5M5 5h14v14"/></svg></span></figure><h3>The Ravine</h3><p>Laurel Canyon · Private home</p></button><button class="tile" data-item="2"><figure><img loading="lazy" src="assets/55.webp" alt=""><span class="round"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 19 19 5M5 5h14v14"/></svg></span></figure><h3>Stone Court</h3><p>Pacific Palisades · Interior</p></button></div></section>
-<section id="process"><div class="section split"><h2>From a bare room<br>to a home.</h2><p>Move the divider to see how light changes with each finish. At Stone Court, we paired a pale oak floor with honed stone to carry the last hour of sunlight through the room.</p></div>
-<div class="compare"><img class="cover" src="assets/56.webp" alt="The unfinished room"><img class="cover after" src="assets/55.webp" alt="Furnished room with oak floors, marble and linen">
-<div class="bar"><span>↔</span></div><input type="range" aria-label="Interior before and after" value="52" min="0" max="100"><b>Finished</b><b>Before</b></div></section>
-<section class="section split" id="studio"><div><small>Forma / Studio</small><h2>One team, from the site to the last detail.</h2><p>Our Los Angeles studio brings architects and interior designers to the same table. Start with a site, a sketch or a room that needs a second look.</p><button class="action" data-inquire="Start a project">Start a project <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 19 19 5M5 5h14v14"/></svg></button></div><img src="assets/p4.webp" loading="lazy" alt="Kitchen island in natural stone"></section>
-
+<header>
+ <a href="#top" class="brand" aria-label="Forma home"><svg viewBox="0 0 25 23" fill="currentColor" aria-hidden="true"><path d="M0 5 14 0v4L4 8v13l-4 2zm6 4 13-5v4l-9 4v7l-4 2zm6 4 12-5v4l-12 5z"/></svg> FORMA</a>
+ <nav><a href="#projects">Projects</a><a href="#process">Interiors</a><a href="#studio">Studio</a></nav>
+ <button data-inquire="Start a project">Start a project <span>↗</span></button>
+ <button class="menu round" aria-label="Navigation" aria-expanded="false"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7"><path d="M2 8h20M2 16h20"/></svg></button>
+</header>
+<div class="build">
+ <div class="hero">
+  <div class="stage">
+   <img class="cover" src="assets/52.webp" fetchpriority="high" alt="Sunset over the Slope House construction site in the Hollywood Hills">
+   <div class="frame cover" aria-hidden="true"><img id="skeleton" class="cover" src="assets/57.webp" alt=""></div>
+   <img id="building" class="cover" src="assets/51.webp" alt="Five floors of curved balconies and planted terraces at Slope House">
+   <div class="dimension" aria-hidden="true"><span id="floor"></span></div>
+  </div>
+  <div class="intro">
+   <small>Los Angeles &nbsp; / &nbsp; Architecture &amp; interiors</small>
+   <h1><span><span>Quiet buildings.</span></span><span><span>Beautifully lived in.</span></span></h1>
+   <button class="action" id="construct">Watch it rise <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M10 2v15M4 11l6 6 6-6"/></svg></button>
+  </div>
+  <div class="portrait-story" aria-hidden="true">
+   <div><small>02 / Structural frame</small><h2>Five levels.</h2><p>A continuous curve on every floor.</p></div>
+   <div><small>03 / Finished elevation</small><h2>Slope House</h2><p>18 residences above West Hollywood.</p></div>
+  </div>
+  <div class="caption">
+   <button class="identity" data-item="0"><b>Slope House <span>↗</span></b><span>West Hollywood, CA</span></button>
+   <div class="steps" role="group" aria-label="Explore stages of construction">
+    <button data-phase="0">Site</button><button data-phase=".615">Structure</button><button data-phase=".93">Residence</button>
+   </div>
+   <a href="#projects">View projects <span>↓</span></a>
+  </div>
+ </div>
+</div>
+<section class="section" id="projects">
+ <div class="row"><div><small>01 &nbsp;/&nbsp; Portfolio</small><h2>Selected work</h2></div>
+ <div class="view-switch" role="group" aria-label="Portfolio layout">
+ <button aria-label="Grid view" aria-pressed="true"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M2 2h7v7H2zM11 2h7v7h-7zM2 11h7v7H2zM11 11h7v7h-7z"/></svg></button>
+ <button aria-label="List view" aria-pressed="false"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M1 4h18M1 10h18M1 16h18"/></svg></button></div></div>
+ <div class="grid"><button class="tile" data-item="0"><figure><img loading="lazy" src="assets/51.webp" alt=""><span class="round"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 19 19 5M5 5h14v14"/></svg></span></figure><h3>Slope House</h3><p>West Hollywood · 18 residences</p></button><button class="tile" data-item="1"><figure><img loading="lazy" src="assets/p1.webp" alt=""><span class="round"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 19 19 5M5 5h14v14"/></svg></span></figure><h3>The Ravine</h3><p>Laurel Canyon · Private home</p></button><button class="tile" data-item="2"><figure><img loading="lazy" src="assets/55.webp" alt=""><span class="round"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 19 19 5M5 5h14v14"/></svg></span></figure><h3>Stone Court</h3><p>Pacific Palisades · Interior</p></button></div>
+</section>
+<section id="process">
+ <div class="section split"><div><small>02 &nbsp;/&nbsp; Stone Court, Pacific Palisades</small><h2>From a bare room<br>to a home.</h2></div>
+ <p>At Stone Court, we paired pale oak with honed stone to carry the last hour of sunlight through the room. Scroll to see it take shape, or drag the divider to compare.</p></div>
+ <div class="interior">
+  <div class="compare">
+   <div class="room">
+    <img class="cover" src="assets/56.webp" loading="lazy" alt="The unfinished room">
+    <div class="furnish cover" aria-hidden="true">
+     <img class="cover" src="assets/55.webp" loading="lazy" alt="">
+    </div>
+    <img class="cover after" src="assets/55.webp" loading="lazy" alt="Furnished room with oak floors, marble and linen">
+   </div>
+   <div class="bar"><span>↔</span></div>
+   <input type="range" aria-label="Interior before and after" value="52" min="0" max="100">
+   <div class="room-caption"><div><small>Stone Court</small><h3>Interior study</h3></div>
+    <div class="room-buttons" role="group" aria-label="Interior view"><button data-room="0">Before</button><button data-room="52">Compare</button><button data-room="100">After</button></div>
+   </div>
+  </div>
+ </div>
+</section>
+<section class="section split" id="studio">
+ <div>
+  <small>03 &nbsp;/&nbsp; The studio</small><h2>From site to finish.</h2>
+  <p>Our Los Angeles architects and interior designers work together from the first survey to the last piece of furniture.</p>
+  <div class="disciplines">
+   <details open><summary>Architecture</summary><p>We map views, shade and the path of the sun before placing the first wall. A model tests the plan against the slope of the site.</p></details>
+   <details><summary>Construction</summary><p>We work alongside builders on site, checking the drawings against real materials, joints and finishes as the structure rises.</p></details>
+   <details><summary>Interior design</summary><p>We draw cabinetry, lay out lighting and select fabrics in the same light they’ll live in.</p></details>
+  </div>
+  <button class="action" data-inquire="Start a project">Start a project ↗</button>
+ </div>
+ <figure class="discipline-image"><img src="assets/51.webp" loading="lazy" alt="Slope House, finished façade"><img src="assets/57.webp" loading="lazy" alt="Slope House concrete frame"><img src="assets/p4.webp" loading="lazy" alt="An oak kitchen and stone island"><figcaption>Slope House &nbsp;/&nbsp; West Hollywood</figcaption></figure>
+</section>
 </main>
-<footer><a href="#top" class="brand">Forma</a><span>Design concept · Illustrative properties and pricing</span><button data-saved>Saved places ♡</button><a href="#top">Back to top ↑</a></footer>
+<footer><a href="#top" class="brand">Forma</a><span>Los Angeles · Concept portfolio</span><button data-saved>Saved places ♡</button><a href="#top">Back to top ↑</a></footer>
 <dialog aria-label="Property information"><button class="round close" aria-label="Close dialog">✕</button><div id="content"></div></dialog>
 </body>
 </html>
